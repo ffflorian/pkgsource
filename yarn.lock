@@ -3675,7 +3675,7 @@ __metadata:
     reflect-metadata: "npm:0.2.2"
     rxjs: "npm:7.8.2"
     tsx: "npm:4.23.15"
-    type-fest: "npm:6.0.2"
+    type-fest: "npm:6.0.3"
     typescript: "npm:6.0.3"
     validate-npm-package-name: "npm:8.0.0"
     vite: "npm:8.3.8"
@@ -4304,12 +4304,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"type-fest@npm:6.0.2":
-  version: 6.0.2
-  resolution: "type-fest@npm:6.0.2"
+"type-fest@npm:6.0.3":
+  version: 6.0.3
+  resolution: "type-fest@npm:6.0.3"
   dependencies:
     tagged-tag: "npm:^1.0.0"
-  checksum: 10c0/e7307bfd1e30dd2894404aaaf31b9299716d7a1104c9892f4c0714550d7cfe784a6288e7712e4e6f0ab364e53cde7a8ec0e98786e74750c6f7375147e7f43409
+  checksum: 10c0/f02b2cf35ac3ed1ad23cb567d24da4275a30500dd47ceb84c529392834f5dfa84b75926b8db73a7f9e929335a16c5c65c27a0dce2c1ed9c331af4e265f0259b2
   languageName: node
   linkType: hard
 
