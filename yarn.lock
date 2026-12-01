@@ -513,9 +513,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@nestjs/common@npm:12.5.1":
-  version: 12.5.1
-  resolution: "@nestjs/common@npm:12.5.1"
+"@nestjs/common@npm:12.6.2":
+  version: 12.6.2
+  resolution: "@nestjs/common@npm:12.6.2"
   dependencies:
     "@standard-schema/spec": "npm:1.1.0"
     file-type: "npm:22.3.0"
@@ -533,13 +533,13 @@ __metadata:
       optional: true
     class-validator:
       optional: true
-  checksum: 10c0/c7822caa48e9be0716fd5e647c8dd80b25a2d209542e0710c75a3775833e52ea53ba4f77160ad960f5647fa271d8701bdf83bd8b8622cb16b879810369148b07
+  checksum: 10c0/6c85e62f7e898450c2577701af847473b34ef6c309aa39eb257e6ab3e1392377252dc823f22951bd0559f8c6356748e413dfe9ecdd9ea11f04043395e91dabaf
   languageName: node
   linkType: hard
 
-"@nestjs/core@npm:12.5.1":
-  version: 12.5.1
-  resolution: "@nestjs/core@npm:12.5.1"
+"@nestjs/core@npm:12.6.2":
+  version: 12.6.2
+  resolution: "@nestjs/core@npm:12.6.2"
   dependencies:
     fast-safe-stringify: "npm:2.1.1"
     iterare: "npm:1.2.1"
@@ -560,7 +560,7 @@ __metadata:
       optional: true
     "@nestjs/websockets":
       optional: true
-  checksum: 10c0/7ce18a8f4cc365e23bae6650379e78712adc73b89392c38cfa5431dbd4b8bcf57ead2050345b315e3d5b1b18457490c0f550bd7d4a83d4de98d9f953eba10634
+  checksum: 10c0/f2c45b26cdf5108d4ec26a6e55a69c58b2c3c215c0bb85302011815d1c9a2db049f2672b5110e7c47db54e051aaa5390f564f96b9470ce59b8ab4b53c039efd0
   languageName: node
   linkType: hard
 
@@ -581,9 +581,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@nestjs/platform-express@npm:12.5.1":
-  version: 12.5.1
-  resolution: "@nestjs/platform-express@npm:12.5.1"
+"@nestjs/platform-express@npm:12.6.2":
+  version: 12.6.2
+  resolution: "@nestjs/platform-express@npm:12.6.2"
   dependencies:
     cors: "npm:2.8.6"
     express: "npm:5.3.0"
@@ -594,7 +594,7 @@ __metadata:
     "@nestjs/common": ^12.0.0
     "@nestjs/core": ^12.0.0
     rxjs: ^7.1.0
-  checksum: 10c0/5dd2c03315f259ffe4bff3c67d4d5b2450e9942514d7591fb14d30db9a01cf12f15e455c0beb844263fe34e71a0a484756ca59c2724ad065542049ad2bfb4076
+  checksum: 10c0/e383a4c71ed690e61ddfd0558745922a472a882c6612a0bedb0705437c209e4dd75f3615f4520987f0ba98027b17191f62eede2d56539004c7f9dc1a9a274f81
   languageName: node
   linkType: hard
 
@@ -3655,9 +3655,9 @@ __metadata:
   dependencies:
     "@ffflorian/oxfmt-config": "npm:1.5.0"
     "@ffflorian/oxlint-config": "npm:1.2.2"
-    "@nestjs/common": "npm:12.5.1"
-    "@nestjs/core": "npm:12.5.1"
-    "@nestjs/platform-express": "npm:12.5.1"
+    "@nestjs/common": "npm:12.6.2"
+    "@nestjs/core": "npm:12.6.2"
+    "@nestjs/platform-express": "npm:12.6.2"
     "@nestjs/swagger": "npm:12.1.2"
     "@types/express": "npm:5.0.6"
     "@types/node": "npm:~26"
