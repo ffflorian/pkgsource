@@ -1,3 +1,19 @@
+## [1.14.44](https://github.com/ffflorian/pkgsource/compare/v1.14.43...v1.14.44) (2026-12-01)
+
+### Bug Fixes
+
+* **deps:** bump cross-spawn from 7.0.6 to 7.1.2 ([#2125](https://github.com/ffflorian/pkgsource/issues/2125)) [ci skip] ([0b35cd8](https://github.com/ffflorian/pkgsource/commit/0b35cd86224020c11b186fbd80761cb0850d3a0a))
+
+### Miscellaneous Chores
+
+* **deps-dev:** bump @ffflorian/oxfmt-config from 1.5.0 to 1.5.1 ([#2120](https://github.com/ffflorian/pkgsource/issues/2120)) ([19dc8d7](https://github.com/ffflorian/pkgsource/commit/19dc8d719bece8cf0f91d30734ed76705c8d28de))
+* **deps-dev:** bump @ffflorian/oxlint-config from 1.2.1 to 1.2.2 ([#2122](https://github.com/ffflorian/pkgsource/issues/2122)) ([dfed701](https://github.com/ffflorian/pkgsource/commit/dfed70111091c4cc3b46ba01a29025e09d9c685d))
+* **deps-dev:** bump @types/node from 26.6.6 to 26.6.11 ([#2124](https://github.com/ffflorian/pkgsource/issues/2124)) ([3a21ea5](https://github.com/ffflorian/pkgsource/commit/3a21ea58851435dec87a5108b27a784c88e9a96a))
+* **deps-dev:** bump lefthook from 2.2.2 to 2.2.3 ([#2123](https://github.com/ffflorian/pkgsource/issues/2123)) ([49fb524](https://github.com/ffflorian/pkgsource/commit/49fb524071837637fd305a70cb9ee46eccbacaca))
+* **deps-dev:** bump the oxlint group across 1 directory with 2 updates ([#2118](https://github.com/ffflorian/pkgsource/issues/2118)) ([4d022a1](https://github.com/ffflorian/pkgsource/commit/4d022a1f2e60f948475d3d08d5b29cff439cd7a2))
+* **deps-dev:** bump the vitest group with 2 updates ([#2119](https://github.com/ffflorian/pkgsource/issues/2119)) ([0b5cf0c](https://github.com/ffflorian/pkgsource/commit/0b5cf0cd3d140980c68c76361d0f3a6bb1e1d08c))
+* **deps-dev:** bump type-fest from 6.0.2 to 6.0.3 ([#2121](https://github.com/ffflorian/pkgsource/issues/2121)) ([345f150](https://github.com/ffflorian/pkgsource/commit/345f15040c80312f6c1fa6ec994a2ea3787a80a0))
+
 ## [1.14.43](https://github.com/ffflorian/pkgsource/compare/v1.14.42...v1.14.43) (2026-11-24)
 
 ### Bug Fixes
