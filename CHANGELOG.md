@@ -1,3 +1,9 @@
+## [1.14.45](https://github.com/ffflorian/pkgsource/compare/v1.14.44...v1.14.45) (2026-12-01)
+
+### Bug Fixes
+
+* **deps:** bump the nestjs group across 1 directory with 3 updates ([#2117](https://github.com/ffflorian/pkgsource/issues/2117)) ([e84e935](https://github.com/ffflorian/pkgsource/commit/e84e935ab6d387f3ee18dc75baf39bc46e49697f))
+
 ## [1.14.44](https://github.com/ffflorian/pkgsource/compare/v1.14.43...v1.14.44) (2026-12-01)
 
 ### Bug Fixes
