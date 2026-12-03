@@ -1,3 +1,17 @@
+## [1.14.46](https://github.com/ffflorian/pkgsource/compare/v1.14.45...v1.14.46) (2026-12-03)
+
+### Bug Fixes
+
+* **deps:** bump the nestjs group across 1 directory with 4 updates ([#2128](https://github.com/ffflorian/pkgsource/issues/2128)) ([dfb12cb](https://github.com/ffflorian/pkgsource/commit/dfb12cbfd42cd0ed15bd78f14e57b9f522c5269f))
+
+### Miscellaneous Chores
+
+* **deps-dev:** bump eslint from 10.15.0 to 10.16.0 ([#2130](https://github.com/ffflorian/pkgsource/issues/2130)) [ci skip] ([0a19981](https://github.com/ffflorian/pkgsource/commit/0a19981884dc0f56f8283c583e1c63d0d03bf47a))
+* **deps-dev:** bump lefthook from 2.2.3 to 2.2.4 ([#2131](https://github.com/ffflorian/pkgsource/issues/2131)) [ci skip] ([473358f](https://github.com/ffflorian/pkgsource/commit/473358f5fc059de0b0ec725cbf2da779156b4b8c))
+* **deps-dev:** bump vite from 8.3.8 to 8.4.0 ([#2129](https://github.com/ffflorian/pkgsource/issues/2129)) [ci skip] ([b7d9c74](https://github.com/ffflorian/pkgsource/commit/b7d9c741346614df13de962bee4d18d3c8c95845))
+* **deps:** bump yarn to version 4.19.0 ([#2126](https://github.com/ffflorian/pkgsource/issues/2126)) ([f334ba8](https://github.com/ffflorian/pkgsource/commit/f334ba8609b0d02971704bc634db88c8840fa857))
+* Group [@ffflorian](https://github.com/ffflorian) dependency updates ([#2127](https://github.com/ffflorian/pkgsource/issues/2127)) [ci skip] ([ead3eff](https://github.com/ffflorian/pkgsource/commit/ead3eff8f85d5e191f6d88ef0cf5629af9326232))
+
 ## [1.14.45](https://github.com/ffflorian/pkgsource/compare/v1.14.44...v1.14.45) (2026-12-01)
 
 ### Bug Fixes
