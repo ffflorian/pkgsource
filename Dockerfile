@@ -1,5 +1,5 @@
 # Build
-FROM node:26.13.1-alpine@sha256:6bd9ab43c0ec0190ca7b2d193906cb8b7edf6e7f4afa43ddeccd6452710bffb5 AS builder
+FROM node:26.14.0-alpine@sha256:0b8e30cad39525bc7475b098af04fae90f37a981945a51bc129288087ec9129f AS builder
 
 ENV NPM_CONFIG_UPDATE_NOTIFIER=false
 
@@ -24,7 +24,7 @@ RUN yarn build && test -f dist/index.js
 RUN yarn workspaces focus --all --production && yarn cache clean
 
 # Run
-FROM node:26.13.1-alpine@sha256:6bd9ab43c0ec0190ca7b2d193906cb8b7edf6e7f4afa43ddeccd6452710bffb5
+FROM node:26.14.0-alpine@sha256:0b8e30cad39525bc7475b098af04fae90f37a981945a51bc129288087ec9129f
 
 ARG COMMIT
 ARG VERSION
