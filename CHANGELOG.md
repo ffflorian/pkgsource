@@ -1,3 +1,9 @@
+## [1.14.47](https://github.com/ffflorian/pkgsource/compare/v1.14.46...v1.14.47) (2026-12-04)
+
+### Bug Fixes
+
+* **deps:** bump node from 26.13.1-alpine to 26.14.0-alpine ([#2132](https://github.com/ffflorian/pkgsource/issues/2132)) ([9e0527c](https://github.com/ffflorian/pkgsource/commit/9e0527ce914712217273d43aa8063c58d67bad60))
+
 ## [1.14.46](https://github.com/ffflorian/pkgsource/compare/v1.14.45...v1.14.46) (2026-12-03)
 
 ### Bug Fixes
