@@ -1,3 +1,19 @@
+## [1.14.48](https://github.com/ffflorian/pkgsource/compare/v1.14.47...v1.14.48) (2026-12-08)
+
+### Bug Fixes
+
+* **deps:** bump node from `0b8e30c` to `454d0b0` ([#2135](https://github.com/ffflorian/pkgsource/issues/2135)) ([fd408aa](https://github.com/ffflorian/pkgsource/commit/fd408aa909aa638637627c89685293fb4d966471))
+
+### Continuous Integration
+
+* **deps:** bump actions/setup-node from 7.1.0 to 7.2.0 ([#2133](https://github.com/ffflorian/pkgsource/issues/2133)) ([809f7a0](https://github.com/ffflorian/pkgsource/commit/809f7a0cb6e71fd3ef541aaa88ff8be2efa58cbd))
+
+### Miscellaneous Chores
+
+* **deps-dev:** bump @ffflorian/oxlint-config ([#2134](https://github.com/ffflorian/pkgsource/issues/2134)) ([7e779f7](https://github.com/ffflorian/pkgsource/commit/7e779f77b6dbc02025d200926ddc70b5b286549f))
+* **deps-dev:** bump the oxlint group with 2 updates ([#2136](https://github.com/ffflorian/pkgsource/issues/2136)) ([dec95bc](https://github.com/ffflorian/pkgsource/commit/dec95bc8053c9b30c4931362f1e7130012fd3268))
+* **deps-dev:** bump vite from 8.4.0 to 8.4.1 ([#2137](https://github.com/ffflorian/pkgsource/issues/2137)) ([8c71ad1](https://github.com/ffflorian/pkgsource/commit/8c71ad1ed0aedc9664d8a08836c9bf014f6af1b9))
+
 ## [1.14.47](https://github.com/ffflorian/pkgsource/compare/v1.14.46...v1.14.47) (2026-12-04)
 
 ### Bug Fixes
