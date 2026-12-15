@@ -1,3 +1,15 @@
+## [1.14.50](https://github.com/ffflorian/pkgsource/compare/v1.14.49...v1.14.50) (2026-12-15)
+
+### Bug Fixes
+
+* **deps:** bump helmet from 8.3.0 to 9.0.0 ([#2141](https://github.com/ffflorian/pkgsource/issues/2141)) ([e972f8d](https://github.com/ffflorian/pkgsource/commit/e972f8db24723f2e656e0fa4a500458176020ed2))
+
+### Miscellaneous Chores
+
+* **deps-dev:** bump lefthook from 2.2.4 to 2.3.2 ([#2140](https://github.com/ffflorian/pkgsource/issues/2140)) ([8be9911](https://github.com/ffflorian/pkgsource/commit/8be99111defe8ed7a49d1a63d97ea3582e7cf3fe))
+* **deps-dev:** bump the oxlint group with 2 updates ([#2139](https://github.com/ffflorian/pkgsource/issues/2139)) ([1f11ef7](https://github.com/ffflorian/pkgsource/commit/1f11ef71ed7adf63fc19de2a64ff395c0bb5a2c2))
+* **deps-dev:** bump vite from 8.4.1 to 8.4.2 ([#2142](https://github.com/ffflorian/pkgsource/issues/2142)) ([8972f87](https://github.com/ffflorian/pkgsource/commit/8972f87319d7bc3190e94ce4ab9c938e00519541))
+
 ## [1.14.49](https://github.com/ffflorian/pkgsource/compare/v1.14.48...v1.14.49) (2026-12-14)
 
 ### Bug Fixes
