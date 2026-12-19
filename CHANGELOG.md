@@ -1,3 +1,9 @@
+## [1.14.51](https://github.com/ffflorian/pkgsource/compare/v1.14.50...v1.14.51) (2026-12-19)
+
+### Bug Fixes
+
+* **docker:** upgrade OS packages in runtime image and add weekly rebuild ([#2143](https://github.com/ffflorian/pkgsource/issues/2143)) ([1a1f0fa](https://github.com/ffflorian/pkgsource/commit/1a1f0fa961c342451c7285a7182a0589ba938471))
+
 ## [1.14.50](https://github.com/ffflorian/pkgsource/compare/v1.14.49...v1.14.50) (2026-12-15)
 
 ### Bug Fixes
