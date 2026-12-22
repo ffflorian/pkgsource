@@ -1,3 +1,23 @@
+## [1.14.53](https://github.com/ffflorian/pkgsource/compare/v1.14.52...v1.14.53) (2026-12-22)
+
+### Bug Fixes
+
+* **deps:** bump semver from 7.6.3 to 7.8.6 ([#2153](https://github.com/ffflorian/pkgsource/issues/2153)) ([9f6f07c](https://github.com/ffflorian/pkgsource/commit/9f6f07c245136524c2ac55542b93a8ae5385ab84))
+* **deps:** bump the nestjs group with 3 updates ([#2146](https://github.com/ffflorian/pkgsource/issues/2146)) [ci skip] ([9f2c93f](https://github.com/ffflorian/pkgsource/commit/9f2c93f2c87f8343f677cbe85e15f7c876ebba46))
+
+### Continuous Integration
+
+* **deps:** bump ffflorian/actions from 1.30.14 to 1.31.1 ([#2145](https://github.com/ffflorian/pkgsource/issues/2145)) ([c7317d3](https://github.com/ffflorian/pkgsource/commit/c7317d38ec3c2fd3fb640b91567e1e9a88ee9e73))
+
+### Miscellaneous Chores
+
+* **deps-dev:** bump @types/node from 26.6.11 to 26.6.12 ([#2149](https://github.com/ffflorian/pkgsource/issues/2149)) ([f115038](https://github.com/ffflorian/pkgsource/commit/f115038afd6799873d741c8d44eee07980e5fbaa))
+* **deps-dev:** bump eslint from 10.16.0 to 10.17.0 ([#2151](https://github.com/ffflorian/pkgsource/issues/2151)) ([1c9b49f](https://github.com/ffflorian/pkgsource/commit/1c9b49f9b9b2ebab4f101b09edb38eb292681b6e))
+* **deps-dev:** bump lefthook from 2.3.2 to 2.3.3 ([#2150](https://github.com/ffflorian/pkgsource/issues/2150)) ([2ae07b2](https://github.com/ffflorian/pkgsource/commit/2ae07b2f7e7a1f60fa060ba793edb41d87e9bd1b))
+* **deps-dev:** bump the oxlint group across 1 directory with 2 updates ([#2147](https://github.com/ffflorian/pkgsource/issues/2147)) ([2da8a37](https://github.com/ffflorian/pkgsource/commit/2da8a3784f00efd7c1e229a13a273fe656f35025))
+* **deps-dev:** bump tsx from 4.23.15 to 4.23.16 ([#2148](https://github.com/ffflorian/pkgsource/issues/2148)) ([a60e540](https://github.com/ffflorian/pkgsource/commit/a60e540cec464cee9433e968fa82e6c144db1544))
+* **deps-dev:** bump vite from 8.4.2 to 8.4.4 ([#2152](https://github.com/ffflorian/pkgsource/issues/2152)) ([1b2973e](https://github.com/ffflorian/pkgsource/commit/1b2973e19dd95099fe022a43b90385d5c10635e0))
+
 ## [1.14.52](https://github.com/ffflorian/pkgsource/compare/v1.14.51...v1.14.52) (2026-12-21)
 
 ### Bug Fixes
