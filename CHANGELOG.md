@@ -1,3 +1,15 @@
+## [1.14.54](https://github.com/ffflorian/pkgsource/compare/v1.14.53...v1.14.54) (2026-12-29)
+
+### Bug Fixes
+
+* **deps:** bump the nestjs group with 4 updates ([#2154](https://github.com/ffflorian/pkgsource/issues/2154)) ([b59a30a](https://github.com/ffflorian/pkgsource/commit/b59a30a2f9753e4ae273ddb7d54439ec643afdb4))
+
+### Miscellaneous Chores
+
+* **deps-dev:** bump the oxlint group with 2 updates ([#2155](https://github.com/ffflorian/pkgsource/issues/2155)) ([0959f0e](https://github.com/ffflorian/pkgsource/commit/0959f0e5358a8c71574ab0bea19dfd371155fe5c))
+* **deps-dev:** bump typescript from 6.0.3 to 7.1.2 ([#2156](https://github.com/ffflorian/pkgsource/issues/2156)) ([1ceb634](https://github.com/ffflorian/pkgsource/commit/1ceb6342b690e57a0af42a7f6dd5f2fed4e21dd5))
+* **deps-dev:** bump vite from 8.4.4 to 8.4.5 ([#2157](https://github.com/ffflorian/pkgsource/issues/2157)) ([af5363b](https://github.com/ffflorian/pkgsource/commit/af5363beda81527e750059f0ac4ff048a53feaf9))
+
 ## [1.14.53](https://github.com/ffflorian/pkgsource/compare/v1.14.52...v1.14.53) (2026-12-22)
 
 ### Bug Fixes
