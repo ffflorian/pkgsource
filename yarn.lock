@@ -473,9 +473,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@nestjs/common@npm:12.7.2":
-  version: 12.7.2
-  resolution: "@nestjs/common@npm:12.7.2"
+"@nestjs/common@npm:12.7.6":
+  version: 12.7.6
+  resolution: "@nestjs/common@npm:12.7.6"
   dependencies:
     "@standard-schema/spec": "npm:1.1.0"
     file-type: "npm:22.3.0"
@@ -493,13 +493,13 @@ __metadata:
       optional: true
     class-validator:
       optional: true
-  checksum: 10c0/e59831b2002cb465e00a8dc524f47e91fb18a26315be5782e70b3a8407881c57e6394f0c3f4ca3d27152f1d0b947c4d33fb1f131454ea2ad65ae408e41c48b46
+  checksum: 10c0/c9619e5ab22cef18f9aa90272a21309643be4cb1dc6ce160f5081aa6cb0fa84de145956467aa24d22a55fbb39aadfded2e1f3b2a81c768d69fded79affbd00d8
   languageName: node
   linkType: hard
 
-"@nestjs/core@npm:12.7.2":
-  version: 12.7.2
-  resolution: "@nestjs/core@npm:12.7.2"
+"@nestjs/core@npm:12.7.6":
+  version: 12.7.6
+  resolution: "@nestjs/core@npm:12.7.6"
   dependencies:
     "@standard-schema/spec": "npm:1.1.0"
     fast-safe-stringify: "npm:2.1.1"
@@ -521,7 +521,7 @@ __metadata:
       optional: true
     "@nestjs/websockets":
       optional: true
-  checksum: 10c0/18c12bc378369767e1c099c5b20bf37df64a3f52488caa5884475167b47b1f0f232e983c6ac8830d0001d5443779150938fbf5b6105c073d3660cb893127d92b
+  checksum: 10c0/9794fb0fd4d9ae7783983a739f9266a4eac78789732b7adfe60c755cc94f95dc63b5e2864bfd6b36c4ec99dd739560d6224b7fec6fee5d09d6f2dca5547ad523
   languageName: node
   linkType: hard
 
@@ -542,9 +542,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@nestjs/platform-express@npm:12.7.2":
-  version: 12.7.2
-  resolution: "@nestjs/platform-express@npm:12.7.2"
+"@nestjs/platform-express@npm:12.7.6":
+  version: 12.7.6
+  resolution: "@nestjs/platform-express@npm:12.7.6"
   dependencies:
     cors: "npm:2.8.6"
     express: "npm:5.3.0"
@@ -555,21 +555,21 @@ __metadata:
     "@nestjs/common": ^12.0.0
     "@nestjs/core": ^12.0.0
     rxjs: ^7.1.0
-  checksum: 10c0/89730c571430262a8ebbddfed0abdb1c46b90244e0080bc87b3780c7866accf4ee4794f37236e2c6a3287fda78c2681fd98bf4f44d1a59743c76d09caa2e079f
+  checksum: 10c0/747345030f6791dd49270e9b152e8fd095ad90de5ce6c5101156c7d922b9aa22c2b6ccc666e91aae812c4f797a7a86a6bdd459c88ff6edbc8d3d94f1c52508ea
   languageName: node
   linkType: hard
 
-"@nestjs/swagger@npm:12.1.3":
-  version: 12.1.3
-  resolution: "@nestjs/swagger@npm:12.1.3"
+"@nestjs/swagger@npm:12.2.0":
+  version: 12.2.0
+  resolution: "@nestjs/swagger@npm:12.2.0"
   dependencies:
     "@microsoft/tsdoc": "npm:0.17.1"
     "@nestjs/mapped-types": "npm:12.0.1"
     "@standard-schema/spec": "npm:1.1.0"
     es-toolkit: "npm:1.53.2"
-    js-yaml: "npm:5.5.0"
+    js-yaml: "npm:5.5.1"
     path-to-regexp: "npm:8.4.2"
-    swagger-ui-dist: "npm:5.35.0"
+    swagger-ui-dist: "npm:5.36.0"
   peerDependencies:
     "@fastify/static": ^8.0.0 || ^9.0.0 || ^10.0.0
     "@nestjs/common": ^12.0.0
@@ -577,7 +577,7 @@ __metadata:
     class-transformer: "*"
     class-validator: "*"
     reflect-metadata: ^0.1.12 || ^0.2.0
-    typescript: ^5.5.0 || ^6.0.0
+    typescript: ^5.5.0 || ^6.0.0 || ^7.0.0
   peerDependenciesMeta:
     "@fastify/static":
       optional: true
@@ -587,7 +587,7 @@ __metadata:
       optional: true
     typescript:
       optional: true
-  checksum: 10c0/71b94128b63a290b535e31708548e1da519eec8aef11e5eae9ed8641851c39a98b000ca0767b7a5cd08c9aebab67d12bb9f1a8764fb52b9866a6bc639405bf06
+  checksum: 10c0/bcd833234705489b6cf0674c146df9f8dcb451497ae9465493a416a94c9e75d2c256b1b066f2c434672089ea6adbea8a7c200a8129c913e502465b4c26270ce0
   languageName: node
   linkType: hard
 
@@ -2757,14 +2757,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"js-yaml@npm:5.5.0":
-  version: 5.5.0
-  resolution: "js-yaml@npm:5.5.0"
+"js-yaml@npm:5.5.1":
+  version: 5.5.1
+  resolution: "js-yaml@npm:5.5.1"
   dependencies:
     argparse: "npm:^3.0.3"
   bin:
     js-yaml: bin/js-yaml.mjs
-  checksum: 10c0/311619f44dd788657e9b81d4b5c60ff367441f364045e3796bc604a41f25819852748fb173ae82f2553d53cb609d7fdb79e0a74148892cb2c085eebe91839b53
+  checksum: 10c0/bfbb271056717cbdea2a49a2be9ea3bb427cc92c75848bf7982d64c59982f9355c8dae4b40b32ef475c6ae6f35d7e5383719ac8075d39e48d99e97c2ebc72a84
   languageName: node
   linkType: hard
 
@@ -3737,10 +3737,10 @@ __metadata:
   dependencies:
     "@ffflorian/oxfmt-config": "npm:1.5.1"
     "@ffflorian/oxlint-config": "npm:1.2.3"
-    "@nestjs/common": "npm:12.7.2"
-    "@nestjs/core": "npm:12.7.2"
-    "@nestjs/platform-express": "npm:12.7.2"
-    "@nestjs/swagger": "npm:12.1.3"
+    "@nestjs/common": "npm:12.7.6"
+    "@nestjs/core": "npm:12.7.6"
+    "@nestjs/platform-express": "npm:12.7.6"
+    "@nestjs/swagger": "npm:12.2.0"
     "@types/express": "npm:5.0.6"
     "@types/node": "npm:~26"
     "@types/validate-npm-package-name": "npm:4.0.2"
@@ -4232,12 +4232,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"swagger-ui-dist@npm:5.35.0":
-  version: 5.35.0
-  resolution: "swagger-ui-dist@npm:5.35.0"
+"swagger-ui-dist@npm:5.36.0":
+  version: 5.36.0
+  resolution: "swagger-ui-dist@npm:5.36.0"
   dependencies:
     "@scarf/scarf": "npm:=1.4.0"
-  checksum: 10c0/573fb15e352bfd0372be3cae10c48391001363cd042feac1a086387ff53750827b3059e3581e2a88cb38df7803d415493c90fe762fdd794c48b7445a15ca0090
+  checksum: 10c0/f71691a04aa776c55679b016c9b101295c287cbf8d26be581c43a782a2a6f73d2d6d013648817834c3d29eaeb9fe1d777cb0655e4b21dd8361545dff4dc382fd
   languageName: node
   linkType: hard
 
